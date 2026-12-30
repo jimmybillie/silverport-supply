@@ -1,5 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0C1824"/>
-  <rect x="0" y="54" width="64" height="10" fill="#1E56A0"/>
-  <text x="32" y="40" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="1" fill="#FFFFFF">SP</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="spBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172D45"/>
+      <stop offset="60%" stop-color="#0C1824"/>
+      <stop offset="100%" stop-color="#070E16"/>
+    </linearGradient>
+    <linearGradient id="silverTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#D7E3F1"/>
+      <stop offset="100%" stop-color="#9FB8D4"/>
+    </linearGradient>
+    <linearGradient id="cobaltFlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- Obsidian Maritime Base -->
+  <rect width="128" height="128" rx="28" fill="url(#spBg)"/>
+  <rect x="2" y="2" width="124" height="124" rx="26" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <!-- Modern Interlocking Geometric S / Port-Link Ribbon Emblem -->
+  <!-- Upper Metallic Silver Chevron-Ribbon -->
+  <path d="M36 46 C36 35 45 28 58 28 H88 C92 28 95 31 95 35 V44 C95 48 92 51 88 51 H59 C54 51 52 53 52 56 C52 59 54 61 59 61 H74 L60 74 H49 C40 74 36 67 36 58 Z" fill="url(#silverTop)"/>
+  <!-- Lower Cobalt-Blue Interlocking Ribbon -->
+  <path d="M92 82 C92 93 83 100 70 100 H40 C36 100 33 97 33 93 V84 C33 80 36 77 40 77 H69 C74 77 76 75 76 72 C76 69 74 67 69 67 H54 L68 54 H79 C88 54 92 61 92 70 Z" fill="url(#cobaltFlow)"/>
 </svg>
